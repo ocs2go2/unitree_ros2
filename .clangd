@@ -1,0 +1,10 @@
+CompileFlags:
+  CompilationDatabase: build
+
+---
+If:
+  PathMatch: "^(install|build|log)/.*"
+Diagnostics:
+  Suppress: "*"          
+Index:
+  Background: Skip

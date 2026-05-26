@@ -112,6 +112,7 @@ CheckOptions:
   #   value: 'CamelCase'
 
 HeaderFilterRegex: '^./include/seam_detector/.*\\.hpp$|^./src/.*\\.hpp$|^./test/.*\\.hpp$'
+
 UseColor: true
 
 WarningsAsErrors: '*'
