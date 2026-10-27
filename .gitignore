@@ -4,3 +4,12 @@
 **/log/
 **/install/
 .cache
+__pycache__/
+
+*.pyc
+
+build/
+
+install/
+
+log/
